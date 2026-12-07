@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**harshsingh-8050/harshsingh-8050** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Harsh Singh 👋
 
-Here are some ideas to get you started:
+### Aspiring Full Stack Web Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 BCA Student
+💻 Interested in Full Stack Web Development
+🌱 Currently Learning HTML, CSS & JavaScript
+🚀 Exploring MERN Stack Development
+🎯 Focused on building practical web projects
+
+## 🛠️ Skills
+
+- HTML5
+- CSS3
+
+## 📚 Currently Learning
+
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+
+## 🎯 My Goals
+
+- Build responsive websites
+- Develop real-world projects
+- Improve problem-solving skills
+- Become a Full Stack Developer
+
+## 🤝 Connect With Me
+
+- GitHub: https://github.com/harshsingh-8050
+
+---
+Thanks for visiting my profile! ⭐
